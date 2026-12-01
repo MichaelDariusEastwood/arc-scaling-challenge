@@ -6,7 +6,7 @@ Alpha (α) Estimator for ARC Principle
 Estimate scaling exponent α from recursive depth vs capability/error data.
 
 Author: Michael Darius Eastwood
-License: MIT
+License: Apache-2.0
 """
 
 import numpy as np

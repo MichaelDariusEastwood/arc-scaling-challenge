@@ -6,7 +6,7 @@ AIC/BIC Model Comparison Calculator
 Compare power-law model against alternatives for ARC Principle testing.
 
 Author: Michael Darius Eastwood
-License: MIT
+License: Apache-2.0
 """
 
 import numpy as np

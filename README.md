@@ -2,7 +2,7 @@
 
 **A Global Research Initiative to Test Eastwood's Principle of Recursive Amplification**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![DOI](https://img.shields.io/badge/DOI-10.17605%2FOSF.IO%2F6C5XB-blue)](https://doi.org/10.17605/OSF.IO/6C5XB)
 
 ---
@@ -87,7 +87,7 @@ A result from these checks is a measurement on the data given, not a verdict on 
 arc-scaling-challenge/
 ├── README.md                    # You are here
 ├── CONTRIBUTING.md              # How to submit results
-├── LICENSE                      # MIT License
+├── LICENSE                      # Apache License 2.0
 ├── requirements.txt             # Python dependencies
 ├── Makefile                     # Easy setup commands
 │
@@ -307,7 +307,7 @@ If you use these tools, please cite:
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+The Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). From 1 December 2026 this toolkit is licensed under Apache 2.0, as the programme's other code is; it carried the MIT licence before that date, and copies obtained under MIT stay under MIT for their recipients.
 
 ---
 

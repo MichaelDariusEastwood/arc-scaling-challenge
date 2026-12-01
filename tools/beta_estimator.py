@@ -8,7 +8,7 @@ Estimate self-referential coupling β from observed α.
 Relationship: α = 1/(1-β)  →  β = 1 - 1/α
 
 Author: Michael Darius Eastwood
-License: MIT
+License: Apache-2.0
 """
 
 import numpy as np
