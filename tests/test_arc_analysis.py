@@ -7,7 +7,7 @@ Run with: pytest tests/ -v
 Or:       python -m pytest tests/ -v
 
 Author: Michael Darius Eastwood
-License: MIT
+License: Apache-2.0
 """
 
 import pytest

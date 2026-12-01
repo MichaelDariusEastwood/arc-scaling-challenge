@@ -6,7 +6,7 @@
 #'   Rscript install_packages.R
 #'
 #' Author: Michael Darius Eastwood
-#' License: MIT
+#' License: Apache-2.0
 
 # Required packages
 required_packages <- c(

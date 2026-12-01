@@ -2,6 +2,6 @@
 # ===============================
 #
 # Author: Michael Darius Eastwood
-# License: MIT
+# License: Apache-2.0
 
 __version__ = "1.0.0"

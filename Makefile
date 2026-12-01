@@ -4,7 +4,7 @@
 # Quick commands for setup and verification.
 #
 # Author: Michael Darius Eastwood
-# License: MIT
+# License: Apache-2.0
 
 .PHONY: help install install-r test verify example clean
 

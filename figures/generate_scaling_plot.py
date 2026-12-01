@@ -6,7 +6,7 @@ Generate Scaling Plot for ARC Principle
 Create publication-quality figures showing power-law scaling.
 
 Author: Michael Darius Eastwood
-License: MIT
+License: Apache-2.0
 """
 
 import numpy as np

@@ -8,7 +8,7 @@ Statistical analysis tools for testing Eastwood's Principle of Recursive Amplifi
 Core equation: U = I × R^α  where α = 1/(1-β)
 
 Author: Michael Darius Eastwood
-License: MIT
+License: Apache-2.0
 Version: 1.0.0
 """
 

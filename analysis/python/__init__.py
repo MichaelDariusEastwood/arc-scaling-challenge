@@ -8,7 +8,7 @@
 #   python -m analysis.python.arc_analysis --data data.csv
 #
 # Author: Michael Darius Eastwood
-# License: MIT
+# License: Apache-2.0
 
 from .arc_analysis import (
     power_law,
