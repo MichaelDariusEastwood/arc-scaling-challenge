@@ -3,7 +3,7 @@
 ARC Principle Analysis Toolkit
 ==============================
 
-Statistical analysis tools for testing Eastwood's Principle of Recursive Amplification.
+Statistical analysis tools for testing Law I, the ARC Principle, a law under test.
 
 Core equation: U = I × R^α  where α = 1/(1-β)
 

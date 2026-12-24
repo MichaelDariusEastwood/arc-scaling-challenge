@@ -1,5 +1,10 @@
 # Real-Model Empirical Test of the Coupled Co-Scaling Law
 
+> **Note added on 24 December 2026. The text below is unchanged.** "Pre-registered" in this file means
+> written down here before a run. H1 to H3 were not registered with OSF or any other registry, and this file
+> entered the repository in the same commit as the first run's results (26 June 2026), so no outside
+> timestamp shows which came first. The law under test is Law II, the ARC Co-Scaling Law; "β" in this file is βC.
+
 **Paper X, §8 - the genuine falsifier.** This is the protocol for testing the
 co-scaling law on a *real frontier model*, not a simulation. The verification
 harness in `code/` proves the maths is internally consistent (code matches the

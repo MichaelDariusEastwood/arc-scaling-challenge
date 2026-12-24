@@ -64,7 +64,7 @@ verify:
 	python -c "from tools.aic_bic_calculator import compare_all_models; print('    OK: aic_bic_calculator.py')"
 	@echo ""
 	@echo "[3/5] Testing beta estimator..."
-	python tools/beta_estimator.py --alpha 2.2
+	python tools/beta_estimator.py --alpha 1.5
 	@echo ""
 	@echo "[4/5] Running example analysis..."
 	python analysis/python/arc_analysis.py --data examples/data/example_ai_sequential_parallel.csv

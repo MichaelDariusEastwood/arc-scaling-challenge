@@ -6,13 +6,13 @@
 
 ## Overview
 
-This protocol specifies how to measure the scaling exponent α (or Λ) in quantum error correction systems under recursive error correction cycles.
+This protocol specifies how to measure the suppression factor Λ, and how to test whether a power law with exponent α describes the same data, in quantum error correction systems under repeated error correction cycles.
 
 ---
 
 ## Background
 
-Google Quantum AI report quantum error correction below the surface code threshold (the title of their paper; their preprint was public from 24 August 2024, and the paper was published in Nature on 9 December 2024; reference below). The programme reads the result in its own terms, which are not the authors': the physical error rate as base potential (I), the code distance as recursive depth (R), and the suppression exponent as α. That reading is graded convergent timing beside the author's record of 8 December 2024, never a prediction, and this protocol is a measurement design, not a registered test.
+Google Quantum AI report quantum error correction below the surface code threshold (the title of their paper; their preprint was submitted to arXiv on 24 August 2024 and public by 27 August 2024, and the paper was published in Nature on 9 December 2024; reference below). The programme reads the result in its own terms, which are not the authors': the physical error rate as base potential (I), the code distance as recursive depth (R), and the suppression exponent as α. That reading is graded convergent timing beside the author's record of 8 December 2024, never a prediction, and this protocol is a measurement design, not a registered test.
 
 ---
 
@@ -34,7 +34,7 @@ Google Quantum AI report quantum error correction below the surface code thresho
 
 ### Variable: Code Distance (d)
 
-The code distance determines how many physical errors can be corrected. Higher d = more recursive error correction.
+The code distance determines how many physical errors can be corrected. This design reads a higher d as a greater recursive depth.
 
 ```
 Measure logical error rate ε_L at:
@@ -82,21 +82,23 @@ For each code distance d:
 
 ## Analysis
 
-### Fit Exponential Suppression
+### Fit Both Forms and Compare Them
 
-The standard model for surface codes:
+The standard model for surface codes is exponential in the code distance:
 
 ```
 ε_L = A × (ε_phys / ε_threshold)^((d+1)/2)
 ```
 
-Equivalently, in ARC notation:
+The form this toolkit fits to an error rate is a power law in depth:
 
 ```
 E(R) = E_0 × R^(-α)
 
-where R ~ (d+1)/2 (effective recursive depth)
+where R = (d+1)/2 is this design's depth coordinate
 ```
+
+These are two different functions, not two notations for one. Fit both and compare them by AIC and BIC. Data that favour the exponential count against a power law in this coordinate.
 
 ### Extract Λ (Lambda)
 
@@ -104,13 +106,10 @@ Google's notation:
 ```
 ε_L(d) / ε_L(d-2) = 1/Λ
 
-Λ = error suppression factor per code distance increment
+Λ = error suppression factor each time the code distance rises by 2
 ```
 
-Relationship to α:
-```
-Λ ≈ 2^α (approximately)
-```
+Under the exponential form Λ is the same at every step. Under the power law the factor changes with depth, (R/(R-1))^α, so Λ and α do not convert into each other.
 
 ---
 

@@ -59,7 +59,7 @@ def interpret_beta(beta: float) -> str:
     """Provide interpretation of β value."""
 
     if beta < 0:
-        return "Negative coupling: Each step degrades previous work"
+        return "Negative coupling in the model: each step adds less than the last (0 < α < 1)"
     elif beta == 0:
         return "No coupling: Steps are independent (α = 1, linear)"
     elif beta < 0.5:
@@ -143,7 +143,7 @@ def main():
 
         print("-"*40)
         print("\nUsage:")
-        print("  python beta_estimator.py --alpha 2.2")
+        print("  python beta_estimator.py --alpha 1.5")
         print("  python beta_estimator.py --beta 0.5")
 
     print("="*50 + "\n")

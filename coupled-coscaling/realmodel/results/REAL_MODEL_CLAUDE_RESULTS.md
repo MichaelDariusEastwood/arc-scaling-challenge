@@ -1,5 +1,11 @@
 # Real-Model Test - Claude (non-simulation)
 
+> **Note added on 24 December 2026. The text below is unchanged.** Two sentences below say more than this run
+> can show. Under Result 2, one pass of the corrector on one frozen solution raised the hidden-test score from
+> 0 to 1.0. It does not measure a rate of correction, so it does not show that correction acts "exactly" as the
+> model's `A·D` term assumes. Under Result 1, "effective β > k" is an interpretation: the run measures neither
+> exponent. The run is one task and one seed, and the scorer was the same model as the engine.
+
 **Model:** Claude Opus (`claude-opus`), driven through the agent-runtime bridge
 (`experiments/scripts/agent_bridge_run.py`, PROTOCOL §5). **Not a simulation:**
 the engine, blind evaluator, and corrector are real model calls; **capability is

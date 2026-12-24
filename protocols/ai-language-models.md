@@ -113,10 +113,9 @@ Log-transform:
 log(E) = log(E_0) - α × log(R)
 ```
 
-Use provided tools:
+Use the analysis script. It splits the file by its `condition` column and fits each condition separately:
 ```bash
-python tools/alpha_estimator.py --data results.csv --condition sequential
-python tools/alpha_estimator.py --data results.csv --condition parallel
+python analysis/python/arc_analysis.py --data results.csv --output results.json
 ```
 
 ### Model Comparison
@@ -126,9 +125,10 @@ Compare power-law fit against alternatives:
 - Exponential: E(R) = a×exp(-b×R)
 - Linear: E(R) = a - b×R
 
-Use AIC/BIC calculator:
+The analysis script makes this comparison for each condition. The two single-series tools read every row of a file as one series, so give them a file that holds one condition only:
 ```bash
-python tools/aic_bic_calculator.py --data results.csv
+python tools/alpha_estimator.py --data sequential_only.csv --errors
+python tools/aic_bic_calculator.py --data sequential_only.csv
 ```
 
 ---
@@ -174,6 +174,6 @@ No result from this protocol decides a registered proposition, because the regis
 
 ---
 
-## Example Submission
+## Example
 
-See `submissions/results/example_ai_submission/` for a complete worked example.
+Use `submissions/TEMPLATE.md` for a submission. `examples/` holds a synthetic data file and the output the analysis script gives for it.
