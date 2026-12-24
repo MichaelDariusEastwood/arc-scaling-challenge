@@ -88,22 +88,26 @@ How was R operationalised?
 
 ---
 
-## Prediction Tests
+## Toolkit Checks
 
-| Prediction | Expected | Observed | Supported? |
-|------------|----------|----------|------------|
-| P1: α_seq > 1 | Yes | | |
-| P2: α_par < 1 | Yes | | |
-| P3: α_seq > α_par | Yes | | |
+C1 to C3 are the toolkit's own checks (see the README). They are not the theory registration's propositions P1 to P23.
+
+| Check | Condition | Observed | Supported? |
+|-------|-----------|----------|------------|
+| C1, sequential recursion | lower end of the interval on α above 1 | | |
+| C2, parallel recursion | upper end of the interval on α below 1 | | |
+| C3, sequential against parallel | sequential α above parallel α | | |
 
 ---
 
 ## Interpretation
 
-**Does this data support the ARC Principle?**
-- [ ] Yes - All predictions supported
-- [ ] Partially - Some predictions supported
-- [ ] No - Predictions falsified
+**What do the checks show on this data?**
+- [ ] All three are supported
+- [ ] Some are supported
+- [ ] None is supported
+
+This is a measurement on the data submitted, not a verdict on Law I, the ARC Principle.
 
 **Key findings:**
 

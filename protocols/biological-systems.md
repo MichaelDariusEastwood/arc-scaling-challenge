@@ -97,8 +97,8 @@ Error(R) = E_0 × R^(-α)
 
 Use Perturbational Complexity Index (PCI):
 ```
-PCI = compressibility of TMS-evoked EEG response
-Higher PCI = more integrated information processing
+PCI = algorithmic complexity of the TMS-evoked EEG response, measured by compressing it
+Higher PCI = a response that is harder to compress (Casali et al. 2013)
 ```
 
 ### Compare Conditions

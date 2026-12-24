@@ -1,6 +1,6 @@
 # Contributing to the ARC Scaling Challenge
 
-Thank you for your interest in testing Eastwood's ARC Principle!
+Thank you for your interest in testing Law I, the ARC Principle, a law under test in the ARC Theory.
 
 ## How to Contribute
 
@@ -74,15 +74,17 @@ All submissions must include:
 
 ---
 
-## What Counts as Falsification?
+## What Your Result Can Show
 
-The ARC Principle is **falsified** if:
+The toolkit runs three checks of its own on your data:
 
-1. Sequential recursion consistently yields α ≤ 1
-2. Parallel recursion consistently yields α ≥ 1
-3. No systematic difference between conditions
+1. **C1, sequential recursion:** supported where the lower end of the interval on α is above 1.
+2. **C2, parallel recursion:** supported where the upper end of the interval on α is below 1.
+3. **C3, sequential against parallel:** supported where the sequential α is above the parallel α.
 
-**We welcome falsifications.** Disproving the principle is just as valuable as confirming it.
+A result is a measurement on the data you submit, not a verdict on Law I, the ARC Principle. Law I can be supported or refuted only under the rules in the theory registration, DOI [10.17605/OSF.IO/P8CKQ](https://doi.org/10.17605/OSF.IO/P8CKQ). Paper III, Section 7, sets out what would falsify the wider framework, DOI [10.17605/OSF.IO/HQCGF](https://doi.org/10.17605/OSF.IO/HQCGF).
+
+**We welcome results that count against the framework.** They are worth as much as results that support it.
 
 ---
 

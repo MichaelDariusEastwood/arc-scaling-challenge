@@ -14,6 +14,6 @@
 __version__ = "1.0.0"
 
 # Note: Individual tools can be run as scripts:
-#   python tools/beta_estimator.py --alpha 2.2
+#   python tools/beta_estimator.py --alpha 1.5
 #   python tools/aic_bic_calculator.py --data data.csv
 #   python tools/alpha_estimator.py --data data.csv

@@ -25,7 +25,7 @@ keywords:
   - reproducibility
 references:
   - type: article
-    title: "The ARC Equation: the Law of Conversion (Paper I)"
+    title: "The ARC Equation: does intelligence compound when each step builds on the last, or merely accumulate?"
     authors:
       - family-names: Eastwood
         given-names: Michael Darius
@@ -34,7 +34,7 @@ references:
     url: "https://www.michaeldariuseastwood.com/research/papers/paper-i-arc-principle.html"
     date-published: 2026-01-17
   - type: article
-    title: "The ARC Equation Measured: Blinded Cross-Architecture Replication and the Retraction of a Super-Linear Estimate"
+    title: "Blinded cross-family replication and the retraction of a super-linear estimate"
     authors:
       - family-names: Eastwood
         given-names: Michael Darius
@@ -43,7 +43,7 @@ references:
     url: "https://www.michaeldariuseastwood.com/research/papers/paper-ii-experimental-validation.html"
     date-published: 2026-01-22
   - type: article
-    title: "The Alignment Scaling Problem: Why External AI Safety Approaches Cannot Scale With Recursive Capability"
+    title: "The alignment scaling problem: do external AI safety approaches keep pace with recursive capability?"
     authors:
       - family-names: Eastwood
         given-names: Michael Darius
@@ -52,14 +52,14 @@ references:
     url: "https://www.michaeldariuseastwood.com/research/papers/paper-iii-alignment-scaling-problem.html"
     date-published: 2026-02-09
   - type: article
-    title: "The ARC Co-Scaling Law (Paper X)"
+    title: "Correction That Out-Scales Drift: when does correction keep pace with a system that improves itself?"
     authors:
       - family-names: Eastwood
         given-names: Michael Darius
         orcid: "https://orcid.org/0009-0004-3222-7442"
     doi: 10.17605/OSF.IO/BSE2Q
     url: "https://www.michaeldariuseastwood.com/research/papers/paper-x-coupled-coscaling-correction.html"
-    date-published: 2026-07-03
+    date-published: 2026-07-04
   - type: article
     title: "The Sequential Edge: Inverse-Entropy Voting Beats Parallel Self-Consistency at Matched Compute"
     authors:
@@ -69,4 +69,4 @@ references:
         given-names: Paras
     year: 2025
     url: "https://arxiv.org/abs/2511.02309"
-    notes: "arXiv:2511.02309 (4 Nov 2025). Independently reports that sequential reasoning outperforms parallel self-consistency at matched compute. Cite for the sequential-vs-parallel result; this toolkit does not claim priority over it."
+    notes: "arXiv:2511.02309 (4 Nov 2025). Reports that sequential reasoning outperforms parallel self-consistency at matched compute. It compares accuracy and fits no scaling exponent. Cite it for the sequential-against-parallel result; this toolkit claims no priority over it."
